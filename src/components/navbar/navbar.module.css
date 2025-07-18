@@ -1,0 +1,46 @@
+.nav{
+    background-color: #fff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 50px;
+}
+.nav .logo{
+   
+    padding-left: 50px;
+}
+.nav .list{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 3px;
+        width: 60%;
+        list-style: none;
+}
+.nav .list .link_list{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+}
+.nav .list .link_list .link{
+    text-decoration: none;
+}
+.nav .list .link_list:hover .link{
+    color: var(--bs-purple);
+    text-decoration: underline var(--bs-purple);
+}
+.nav .list .link_list button{ 
+    background-color: var(--bs-purple);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: 1px;
+    margin-top: 10px;
+}
+.active{
+    color: var(--bs-purple);
+    text-decoration: underline var(--bs-purple) !important;;
+}

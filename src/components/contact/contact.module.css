@@ -1,0 +1,119 @@
+li{
+    list-style: none;
+}
+.title{
+    width: 100%;
+    background-color: #f7f7f7;
+    height: 80px;
+    text-align: center;
+    overflow: auto;
+    
+}
+.title p{
+    margin-top: 25px;
+}
+.column{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin:50px auto;
+}
+.column .connect{
+    width: 30%;
+    background-color: #f3f3f3;
+    text-align: center;
+    height: 300px;
+}
+li{
+    width: 100%;
+    text-align: left;
+    margin: 0% 0% 10px 0%;
+    display: flex;
+    justify-content:start;
+    align-items: center;
+    gap:1px
+} 
+li p{
+    margin: 0px;
+    font-size: 10px;
+}
+.icon{
+    margin-right: 30px;
+  
+    
+}
+ul{
+    width: 70%;
+    margin:50px auto;
+    padding: 0px;
+}
+h2{
+    color: #4d4d4d;
+    margin-bottom: 0%;
+}
+.follow ul{
+    margin-top: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+a{
+    color: #4d4d4d
+}
+.follow ul li:hover a{
+    color: rgb(147, 74, 216);
+}
+/*form*/
+.form{
+    width: 65%;
+    background-color: #f3f3f3;
+    text-align: left;
+    height: 300px;
+   
+}
+.form h2{
+    margin-left: 40px;
+}
+.form .format{
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    margin:35px auto;
+}
+.form .format .input{
+    width: 47%;
+    border: 1px solid #c1c1c1;
+    padding-left: 5px 5px 5px 0;
+    background-color: transparent;
+    
+}
+.form .format .subject{
+    margin: 20px 0;
+    width: 100%;
+    border: 1px solid #c1c1c1;
+    background-color: transparent;
+}
+.form .format .text{
+    width: 100%;
+    height: 80px;
+    border: 1px solid #c1c1c1;
+    background-color: transparent;
+}
+.form .format .style{
+background-color: var(--bs-purple);
+border: none;
+color: #fff;
+font-size: 14px;
+font-weight: 500;
+line-height: 1;
+margin-top: 10px;
+padding: 5px 20px;
+text-transform: uppercase;
+}
+.form .format .style:hover {
+    background-color: #404040;
+}

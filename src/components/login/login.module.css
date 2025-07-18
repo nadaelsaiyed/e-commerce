@@ -1,0 +1,41 @@
+.login{
+
+    width: 60%;
+    margin:50px auto;
+    text-align: center;
+}
+.login h2 span{
+    color: #a749ff;
+}
+.login .form{
+    margin-top: 50px;
+    /* border: 1px solid #000; */
+    height: 70vh;
+    box-shadow : 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow: auto;
+    width: 100%;
+}
+.login .form .formGroup{
+    margin-top: 50px;
+    margin-bottom: 10px;
+}
+
+.login .form input{
+    width: 80%;
+    margin: auto;
+    margin-bottom: 20px;
+    padding: 10px 10px;
+}
+.formGroupLogin{
+    text-align: start;
+    margin-left: 10%;
+}
+.formGroupLogin button{
+    border: none;
+    padding: 10px 15px;
+    transition: 1s;
+}
+.formGroupLogin button:hover{
+    background-color: #a749ff;
+    color: #fff;
+}

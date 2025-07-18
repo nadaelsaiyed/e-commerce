@@ -1,0 +1,50 @@
+.accessories {
+    display: flex;
+    justify-content: space-between;
+    width: 85%;
+    margin: 50px auto;
+}
+
+.acc {
+    width: 32%;
+    position: relative;
+    height: 150px;
+    padding: 0%;
+    cursor: pointer;
+    
+    overflow: hidden;
+    
+}
+.acc:hover img{
+    transform: scale(1.1);
+}
+
+.content {
+    position: absolute;
+    top: 1%;
+    left: 5%;
+    width: 100%;
+    height: 20%;
+}
+.content h2{
+    color: #915342;
+    font-family: Cormorant Garamond;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 0%;
+}
+.content p{
+    margin-top: 0%;
+   font-size: 10px;
+   margin-bottom: 20px;
+   text-align: start;
+}
+.content span{
+    color: #915342;
+}
+.acc img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .3s ease;
+}

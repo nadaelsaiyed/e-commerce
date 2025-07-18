@@ -1,0 +1,55 @@
+.container{
+    width: 95%;
+    margin: auto;
+    overflow: auto;
+}
+.container h2{
+width: 100%;
+color: #000;
+text-align: center;
+font-size: 30px;
+font-weight: 600;
+margin-top: 100px;
+padding: 0 0 15px;
+position: relative;
+}
+.container h2:before {
+    background-color: #000;
+    bottom: 0;
+    content: "";
+    height: 2px;
+    left: 0;
+    margin: 0 auto;
+    position: absolute;
+    right: 0;
+    width: 80px;
+}
+p{
+    width: 100%;
+    text-align: center;
+}
+.container .row{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.container .row .column{
+    width: 24%;
+    background-color: #f7f7f7;
+}
+.container .row .column .image{
+    width: 100%;
+}
+.container .row .column .image img{
+    width: 100%;
+}
+
+.container .row .column .content{
+    text-align: center;
+   
+}
+.container .row .column .content p{
+    margin-bottom: 20px;
+    margin-top: 0%;
+}
